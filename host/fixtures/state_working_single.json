@@ -1,0 +1,30 @@
+{
+  "v": 1, "t": "state", "seq": 1,
+  "now": 1763472125, "tz": 3600,
+  "cal": {"title": "Engineering All-Hands", "start": 1763472305, "end": 1763475305},
+  "slack": null,
+  "claude": {
+    "light": "working",
+    "focus": {
+      "sid": "a07be2", "project": "api", "activity": "working",
+      "detail": "Bash: Run unit tests for the auth module", "since": 1763471900,
+      "model": "Opus 5.5", "ctx": 78, "cost": 12.4
+    },
+    "sessions": [],
+    "more": 0,
+    "limits": {
+      "h5": {"pct": 87.0, "reset": 1763473400},
+      "d7": {"pct": 52.5, "reset": 1764000000},
+      "at": 1763472100
+    }
+  },
+  "prs": {
+    "ok": true, "at": 1763472000, "err": null,
+    "mine":   {"n": 3, "ready": 1, "items": [
+      {"repo": "api", "num": 131, "title": "Add retry budget to token refresh", "upd": 1763468525, "draft": false},
+      {"repo": "api", "num": 129, "title": "WIP: split auth middleware", "upd": 1763385725, "draft": true},
+      {"repo": "web", "num": 90, "title": "Dark mode for settings page", "upd": 1763212925, "draft": false}
+    ]},
+    "review": {"n": 0, "items": []}
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "v": 1, "t": "state", "seq": 1,
+  "now": 1763472125, "tz": 3600,
+  "cal": {"title": "1:1 with Ana", "start": 1763480225, "end": 1763482025},
+  "slack": null,
+  "claude": {
+    "light": "idle",
+    "focus": {
+      "sid": "c1d2e3", "project": "infra", "activity": "idle",
+      "detail": "done", "since": 1763470000,
+      "model": null, "ctx": null, "cost": null
+    },
+    "sessions": [],
+    "more": 0,
+    "limits": null
+  },
+  "prs": null
+}

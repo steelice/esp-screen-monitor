@@ -1,0 +1,34 @@
+{
+  "v": 1, "t": "state", "seq": 1,
+  "now": 1763472125, "tz": 3600,
+  "cal": {"title": "Ретроспектива сприн…", "start": 1763470925, "end": 1763472725},
+  "slack": {"n": 99},
+  "claude": {
+    "light": "waiting",
+    "focus": {
+      "sid": "9e8d7c", "project": "very-long-project-name-th…", "activity": "waiting",
+      "detail": "Claude needs your permission to use mcp__github__create_pull_requ…", "since": 1763468000,
+      "model": "Sonnet 5.5", "ctx": 100, "cost": 123.45
+    },
+    "sessions": [
+      {"sid": "a1", "project": "api", "activity": "working"},
+      {"sid": "a2", "project": "web-frontend", "activity": "working"},
+      {"sid": "a3", "project": "infra", "activity": "idle"}
+    ],
+    "more": 2,
+    "limits": {
+      "h5": {"pct": 99.0, "reset": 1763470000},
+      "d7": {"pct": 96.0, "reset": 1763500000},
+      "at": 1763460000
+    }
+  },
+  "prs": {
+    "ok": false, "at": 1763470900, "err": "net",
+    "mine":   {"n": 12, "ready": 10, "items": []},
+    "review": {"n": 104, "items": [
+      {"repo": "платформа", "num": 4521, "title": "Терраформ: модуль VPC и пиринг между регионами", "upd": 1763471525, "draft": false},
+      {"repo": "a-very-long-repo-na…", "num": 99999, "title": "A really long PR title that will certainly not fit on one line of the screen", "upd": 1731936125, "draft": false},
+      {"repo": "web", "num": 7, "title": "Draft: experiment", "upd": 1763472080, "draft": true}
+    ]}
+  }
+}

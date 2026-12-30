@@ -1,0 +1,18 @@
+.DS_Store
+
+# PlatformIO
+firmware/.pio/
+firmware/.vscode/
+firmware/src/secrets.h
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# local agent config (lives in ~/.config/work-monitor/, never in the repo)
+config.toml
+
+# personal notes for Claude Code
+CLAUDE.local.md

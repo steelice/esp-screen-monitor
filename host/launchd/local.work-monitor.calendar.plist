@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Template: host/calendar/install.sh replaces __HOME__ and copies it to ~/Library/LaunchAgents/. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.work-monitor.calendar</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__HOME__/.local/share/work-monitor/WorkMonitorCalendar.app/Contents/MacOS/wm-calendar</string>
+  </array>
+  <!-- GUI session only: the one-time calendar permission dialog needs it. -->
+  <key>LimitLoadToSessionType</key>
+  <string>Aqua</string>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ThrottleInterval</key>
+  <integer>60</integer>
+  <key>StandardErrorPath</key>
+  <string>__HOME__/Library/Logs/work-monitor/calendar.log</string>
+</dict>
+</plist>

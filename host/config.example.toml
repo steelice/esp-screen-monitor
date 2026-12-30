@@ -1,0 +1,66 @@
+# Work Monitor agent config -> copy to ~/.config/work-monitor/config.toml (chmod 600).
+# Every key is optional; defaults live in wm_agent/config.py.
+# No secrets here: the GitHub token stays inside `gh` (see [prs]).
+
+[serial]
+port = ""          # empty = autodetect CH340 (1A86:7523); else e.g. "/dev/cu.usbserial-1420"
+baud = 115200
+
+[agent]
+state_dir   = "~/.local/state/work-monitor"
+scan_ms     = 250   # how often hook/statusline files are re-read
+debounce_ms = 150   # coalesce bursts of changes into one snapshot
+keepalive_s = 10    # resend the snapshot even if nothing changed
+
+[claude]
+working_stale_min = 30    # working/waiting session with no events -> not alive
+idle_stale_min    = 120   # idle session with no events -> not alive
+max_chips         = 3     # other sessions shown as chips, rest -> "+N"
+
+[accounts]
+# Claude accounts. Id = basename of CLAUDE_CONFIG_DIR without leading dots
+# (~/.claude-work -> "claude-work"); "default" when unset or ~/.claude.
+# The label is shown next to the limit bars (<= 8 chars).
+# default     = "max"
+# claude-work = "pro"
+
+# The original statusLine command is kept verbatim in
+# ~/.config/work-monitor/statusline-chain.sh (written by the installer).
+
+[prs]
+enabled  = true
+# "github" = real PRs via the gh CLI (`gh auth login` once; errors show as
+# `no gh` / `auth` / `net` / `rate` on screen), "stub" = obvious demo data,
+# "none" = hide the block.
+provider = "github"
+poll_s   = 120
+items    = 3
+gh_hostname = ""        # GitHub Enterprise host; "" = github.com
+# GitHub search syntax. `sort:updated-desc` is appended unless a sort: is given.
+# Narrow to work: add "org:my-company". Skip drafts: add "-is:draft".
+# Only direct review requests (not via teams): "user-review-requested:@me".
+query_mine   = "is:pr is:open archived:false author:@me"
+query_review = "is:pr is:open archived:false review-requested:@me"
+
+[calendar]
+# Next meeting in the header, from Calendar.app (Google Workspace synced there)
+# via the EventKit helper (host/calendar; macOS asks for access once).
+enabled        = true
+calendars      = []   # calendar titles, e.g. ["me@company.com"]; [] = all but subscribed/birthdays
+min_attendees  = 2    # the count includes you: 2 = someone else is invited
+horizon_h      = 12   # count down to meetings starting within this many hours
+
+[slack]
+# "S6" in the header when Slack's Dock icon shows a number (DMs + mentions).
+enabled   = true
+bundle_id = "com.tinyspeck.slackmacgap"
+poll_s    = 15        # only while the board is connected
+
+[ble]
+# Bluetooth LE link via the CoreBluetooth bridge (host/ble; macOS asks for
+# Bluetooth access once). Needs a firmware with BLE (scripts/flash.sh all|ble)
+# and the pairing key (scripts/wifi.sh add/here, or scripts/ble.sh pair).
+# Order of links: Wi-Fi, then BLE, then USB.
+enabled      = true
+retry_s      = 15     # after the bridge didn't find the board
+hello_wait_s = 10     # scan + connect, then the board's hello

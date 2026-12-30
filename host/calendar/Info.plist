@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Bundle identity for the calendar helper: TCC keys calendar access to this
+     bundle id + signature and shows the usage string in the permission dialog. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key>
+  <string>local.work-monitor.calendar</string>
+  <key>CFBundleName</key>
+  <string>Work Monitor Calendar</string>
+  <key>CFBundleDisplayName</key>
+  <string>Work Monitor Calendar</string>
+  <key>CFBundleExecutable</key>
+  <string>wm-calendar</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleVersion</key>
+  <string>1</string>
+  <key>CFBundleShortVersionString</key>
+  <string>1.0</string>
+  <key>LSMinimumSystemVersion</key>
+  <string>14.0</string>
+  <key>LSUIElement</key>
+  <true/>
+  <key>NSCalendarsFullAccessUsageDescription</key>
+  <string>Shows the time to your next meeting on the Work Monitor desk display. Events stay on this Mac.</string>
+  <key>NSCalendarsUsageDescription</key>
+  <string>Shows the time to your next meeting on the Work Monitor desk display. Events stay on this Mac.</string>
+</dict>
+</plist>

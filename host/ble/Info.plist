@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Bundle identity for the BLE bridge: TCC keys Bluetooth access to this
+     bundle id + signature and shows the usage string in the permission dialog. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key>
+  <string>local.work-monitor.ble</string>
+  <key>CFBundleName</key>
+  <string>Work Monitor Bluetooth</string>
+  <key>CFBundleDisplayName</key>
+  <string>Work Monitor Bluetooth</string>
+  <key>CFBundleExecutable</key>
+  <string>wm-ble</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleVersion</key>
+  <string>1</string>
+  <key>CFBundleShortVersionString</key>
+  <string>1.0</string>
+  <key>LSMinimumSystemVersion</key>
+  <string>14.0</string>
+  <key>LSUIElement</key>
+  <true/>
+  <key>NSBluetoothAlwaysUsageDescription</key>
+  <string>Talks to the Work Monitor desk display over Bluetooth when there is no cable or Wi-Fi.</string>
+</dict>
+</plist>

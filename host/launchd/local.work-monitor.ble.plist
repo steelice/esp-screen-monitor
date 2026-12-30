@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Template: host/ble/install.sh replaces __HOME__ and copies it to ~/Library/LaunchAgents/. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.work-monitor.ble</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__HOME__/.local/share/work-monitor/WorkMonitorBLE.app/Contents/MacOS/wm-ble</string>
+  </array>
+  <!-- GUI session only: the one-time Bluetooth permission dialog needs it. -->
+  <key>LimitLoadToSessionType</key>
+  <string>Aqua</string>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ThrottleInterval</key>
+  <integer>60</integer>
+  <key>StandardErrorPath</key>
+  <string>__HOME__/Library/Logs/work-monitor/ble.log</string>
+</dict>
+</plist>

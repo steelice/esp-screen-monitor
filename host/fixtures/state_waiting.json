@@ -1,0 +1,32 @@
+{
+  "v": 1, "t": "state", "seq": 1,
+  "now": 1763472125, "tz": 3600,
+  "cal": {"title": "Standup", "start": 1763472845, "end": 1763473745},
+  "slack": {"n": 3},
+  "claude": {
+    "light": "waiting",
+    "focus": {
+      "sid": "3f9c1a", "project": "work-monitor", "activity": "waiting",
+      "detail": "approve: Bash", "since": 1763472100,
+      "model": "Opus 5.5", "ctx": 43, "cost": 1.23
+    },
+    "sessions": [
+      {"sid": "a07be2", "project": "api", "activity": "working"},
+      {"sid": "c1d2e3", "project": "infra", "activity": "idle"}
+    ],
+    "more": 0,
+    "limits": {
+      "h5": {"pct": 24.0, "reset": 1763480000},
+      "d7": {"pct": 41.0, "reset": 1763900000},
+      "at": 1763472000
+    }
+  },
+  "prs": {
+    "ok": true, "at": 1763472050, "err": null,
+    "mine":   {"n": 4, "ready": 0, "items": []},
+    "review": {"n": 2, "items": [
+      {"repo": "api", "num": 123, "title": "Fix auth retry on 401", "upd": 1763299325, "draft": false},
+      {"repo": "web", "num": 88,  "title": "Bump deps",             "upd": 1763454125,  "draft": false}
+    ]}
+  }
+}
